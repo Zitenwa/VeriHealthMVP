@@ -348,7 +348,7 @@ export default function Login() {
             <div className="text-xs text-muted-foreground space-y-1">
               <p><strong>Clinician:</strong> clinician@verihealth.com</p>
               <p><strong>Patient:</strong> patient1@example.com</p>
-              <p className="text-xs opacity-75">(You'll need to set up users in Supabase first)</p>
+              <p className="text-xs opacity-75">(You'll need to set up a user to start)</p>
             </div>
           </div>
 
@@ -374,7 +374,7 @@ export default function Login() {
         <div className="relative z-10">
           <div className="inline-flex items-center rounded-full border border-sidebar-border bg-sidebar-accent/50 px-3 py-1 text-sm backdrop-blur-sm">
             <ShieldCheck className="mr-2 h-4 w-4 text-primary" />
-            HIPAA Compliant & Secure
+            NDHI Compliant & Secure
           </div>
         </div>
 
@@ -384,7 +384,7 @@ export default function Login() {
               "VeriHealth has transformed how we monitor chronic conditions. The real-time risk scoring helps us intervene days before a crisis occurs."
             </p>
             <footer className="text-sm text-sidebar-foreground/60">
-              — Dr. Sarah Chen, Chief of Cardiology
+              — Dr. Matthias Ichoku, Chief of Cardiology
             </footer>
           </blockquote>
         </div>
